@@ -13,8 +13,6 @@ Bem-vindo(a) à Wiki do curso de React com Vite! Aqui você encontrará o passo 
 
 ### 🛠️ Desenvolvendo com React
 - [useState](./useState-no-React)
-- [Instalando bibliotecas adicionais](./Instalando-Bibliotecas)
-- [Gerenciando rotas com React Router](./React-Router)
 
 ### 🧪 Extras
 - [Dicas e boas práticas](./Boas-Praticas)
