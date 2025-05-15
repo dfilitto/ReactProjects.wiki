@@ -12,7 +12,7 @@ Bem-vindo(a) à Wiki do curso de React com Vite! Aqui você encontrará o passo 
 - [Estrutura de pastas do Vite + React](./Estrutura-de-Pastas)
 
 ### 🛠️ Desenvolvendo com React
-- [Modificando o App.jsx](./Modificando-o-App)
+- [useState](./useState-no-React)
 - [Instalando bibliotecas adicionais](./Instalando-Bibliotecas)
 - [Gerenciando rotas com React Router](./React-Router)
 
