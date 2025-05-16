@@ -12,6 +12,7 @@ Bem-vindo(a) à Wiki do curso de React com Vite! Aqui você encontrará o passo 
 - [Estrutura de pastas do Vite + React](./Estrutura-de-Pastas)
 
 ### 🛠️ Desenvolvendo com React
+- [props](./props)
 - [useState](./useState)
 
 ### 🧪 Extras
